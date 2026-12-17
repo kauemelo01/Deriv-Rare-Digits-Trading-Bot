@@ -1,0 +1,15 @@
+{
+  "app_id": "YOUR_APP_ID",
+  "trade": {
+    "symbol": "1HZ50V",
+    "duration": 1,
+    "duration_unit": "t",
+    "strategy": 1
+  },
+  "account": {
+    "name": "gmail_i1",
+    "account_id": "YOUR_ACCOUNT_ID",
+    "currency": "USD",
+    "stake": 200
+  }
+}

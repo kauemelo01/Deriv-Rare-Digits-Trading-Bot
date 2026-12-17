@@ -1,0 +1,9 @@
+_logs/
+__pycache__/
+*Zone.Identifier*
+balance.json
+state.json
+Log*
+log*
+config.json
+research/data/
